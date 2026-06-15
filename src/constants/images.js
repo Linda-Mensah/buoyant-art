@@ -1,0 +1,22 @@
+export const IMAGES = {
+  heroBg:
+    "https://images.unsplash.com/photo-1564767655658-2565f8ad7da1?q=80&w=2070&auto=format",
+  tattoo1:
+    "https://images.unsplash.com/photo-1598542753684-6d2b392b6f67?q=80&w=1887&auto=format",
+  tattoo2:
+    "https://images.unsplash.com/photo-1590959651373-a3db0f38aef7?q=80&w=2070&auto=format",
+  artwork1:
+    "https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?q=80&w=1887&auto=format",
+  artwork2:
+    "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?q=80&w=1780&auto=format",
+  piercing1:
+    "https://images.unsplash.com/photo-1605496036000-3c4f77851c86?q=80&w=1887&auto=format",
+  piercing2:
+    "https://images.unsplash.com/photo-1611145391254-8376f556b2ef?q=80&w=1887&auto=format",
+  salon1:
+    "https://images.unsplash.com/photo-1562322140-8baeececf3df?q=80&w=2069&auto=format",
+  salon2:
+    "https://images.unsplash.com/photo-1585747860715-2ba37e788b70?q=80&w=2070&auto=format",
+  aboutBg:
+    "https://images.unsplash.com/photo-1583160157651-e924659aa42f?q=80&w=1974&auto=format",
+};
